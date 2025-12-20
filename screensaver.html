@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Screensaver</title>
+    <link rel="stylesheet" href="screensaver-styles.css">
+</head>
+<body>
+    <canvas id="screensaver"></canvas>
+
+    <div class="controls">
+        <button id="playPauseBtn" class="control-btn">
+            <span class="pause-icon">⏸</span>
+            <span class="play-icon" style="display: none;">▶</span>
+        </button>
+
+        <div class="effect-selector">
+            <button class="effect-btn active" data-effect="particles">Particles</button>
+            <button class="effect-btn" data-effect="waves">Waves</button>
+            <button class="effect-btn" data-effect="starfield">Starfield</button>
+            <button class="effect-btn" data-effect="plasma">Plasma</button>
+            <button class="effect-btn" data-effect="matrix">Matrix</button>
+            <button class="effect-btn" data-effect="fireworks">Fireworks</button>
+        </div>
+
+        <button id="fullscreenBtn" class="control-btn">
+            <span>⛶</span>
+        </button>
+    </div>
+
+    <div class="info">
+        <div id="effectName">Particles</div>
+        <div id="time"></div>
+    </div>
+
+    <script src="screensaver-script.js"></script>
+</body>
+</html>
